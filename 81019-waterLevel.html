@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>o711. 1. 裝飲料 - 高中生程式解題系統</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #e67e22;
+            border-left: 5px solid #e67e22;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        .info {
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: "Courier New", Courier, monospace;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .hint {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>o711. 1. 裝飲料</h1>
+
+    <div class="info">
+        <p><strong>通過率：</strong>2111人 / 2578人 (82%)</p>
+        <p><strong>最近更新：</strong>2024-10-21</p>
+        <p><strong>出處：</strong>2024年10月 APCS</p>
+    </div>
+
+    <h2>題目描述 (Content)</h2>
+    <p>
+        有一個杯子，可將其體積視為由兩個長方體組成（如下圖，請想像一個下寬上窄或下窄上寬的階梯狀杯子）。<br>
+        下方的長方體底面積為 <code>w<sub>1</sub> × w<sub>1</sub> cm<sup>2</sup></code>，高為 <code>h<sub>1</sub> cm</code>。<br>
+        上方的長方體底面積為 <code>w<sub>2</sub> × w<sub>2</sub> cm<sup>2</sup></code>，高為 <code>h<sub>2</sub> cm</code>。
+    </p>
+    <p>
+        一開始杯子為空。要裝 <code>n</code> 次飲料，每一次裝 <code>v cm<sup>3</sup></code> 容量的飲料，當水杯滿時水位不再上升。
+        問這 <code>n</code> 次倒飲料中，<strong>水位上升變化量最高</strong>是幾 cm。
+    </p>
+
+    <h2>輸入說明 (Input)</h2>
+    <p>第一行有一個正整數 <code>n</code> (1 ≤ n ≤ 10) 代表要裝 n 次飲料。</p>
+    <p>接下來一行有 4 個正整數 <code>w<sub>1</sub>, w<sub>2</sub>, h<sub>1</sub>, h<sub>2</sub></code> (1 ≤ w<sub>1</sub>, w<sub>2</sub>, h<sub>1</sub>, h<sub>2</sub> ≤ 50) 代表杯子的寬度與高度。</p>
+    <p>最後一行有 <code>n</code> 個正整數代表每次裝飲料的容量 <code>v</code>。保證每次水位上升都是整數。</p>
+
+    <h2>輸出說明 (Output)</h2>
+    <p>輸出這 <code>n</code> 次倒水中，上升變化量最大的高度為何。</p>
+
+    <h2>評分方式</h2>
+    <ul>
+        <li>(60%) <code>n = 1</code>，即答案為倒水後的高度。</li>
+        <li>(40%) 無限制。</li>
+    </ul>
+
+    <h2>測資資訊</h2>
+    <p>記憶體限制：256 MB</p>
+    <ul>
+        <li>公開測資點 #0 ~ #19 (各 5%): 1.0s, &lt;1K</li>
+    </ul>
+
+    <div class="hint">
+        <strong>提示 (Hint)：</strong>
+        <p>感謝 王晨宇 提供範例測資與題目資訊。</p>
+    </div>
+
+    <h2>討論區精選</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>主題</th>
+                <th>發布日期</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>解題報告 C語言詳解</td>
+                <td>2025-03-22</td>
+            </tr>
+            <tr>
+                <td>解題報告 給卡80%的建議</td>
+                <td>2024-12-29</td>
+            </tr>
+            <tr>
+                <td>解題報告 簡單易懂的C++解法</td>
+                <td>2026-03-01</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
